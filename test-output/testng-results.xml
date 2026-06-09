@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-05T17:15:47 IST" name="API Automation Suite" finished-at="2026-06-05T17:16:03 IST" duration-ms="16859">
+    <groups>
+    </groups>
+    <test started-at="2026-06-05T17:15:47 IST" name="API Tests" finished-at="2026-06-05T17:16:03 IST" duration-ms="16859">
+      <class name="tests.GetSingleProductTest">
+        <test-method signature="getSingleProductTest()[pri:0, instance:tests.GetSingleProductTest@3e58a80e]" started-at="2026-06-05T17:15:59 IST" name="getSingleProductTest" finished-at="2026-06-05T17:16:00 IST" duration-ms="726" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleProductTest -->
+      </class> <!-- tests.GetSingleProductTest -->
+      <class name="tests.DeleteProductTest">
+        <test-method signature="deleteProductTest()[pri:0, instance:tests.DeleteProductTest@79924b]" started-at="2026-06-05T17:16:03 IST" name="deleteProductTest" finished-at="2026-06-05T17:16:03 IST" duration-ms="403" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductTest -->
+      </class> <!-- tests.DeleteProductTest -->
+      <class name="tests.GetUserTest">
+        <test-method signature="getProductsTest()[pri:0, instance:tests.GetUserTest@2e005c4b]" started-at="2026-06-05T17:15:47 IST" name="getProductsTest" finished-at="2026-06-05T17:15:59 IST" duration-ms="12787" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductsTest -->
+      </class> <!-- tests.GetUserTest -->
+      <class name="tests.CreateProductTest">
+        <test-method signature="createProductTest()[pri:0, instance:tests.CreateProductTest@4fb61f4a]" started-at="2026-06-05T17:16:00 IST" name="createProductTest" finished-at="2026-06-05T17:16:02 IST" duration-ms="1527" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createProductTest -->
+      </class> <!-- tests.CreateProductTest -->
+      <class name="tests.UpdateProductTest">
+        <test-method signature="updateProductTest()[pri:0, instance:tests.UpdateProductTest@4fb0f2b9]" started-at="2026-06-05T17:16:02 IST" name="updateProductTest" finished-at="2026-06-05T17:16:03 IST" duration-ms="1209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProductTest -->
+      </class> <!-- tests.UpdateProductTest -->
+    </test> <!-- API Tests -->
+  </suite> <!-- API Automation Suite -->
+</testng-results>

@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="API Automation Suite">
+
+    <test name="API Tests">
+
+        <classes>
+
+            <class name="tests.GetUserTest"/>
+            <class name="tests.GetSingleProductTest"/>
+            <class name="tests.CreateProductTest"/>
+            <class name="tests.UpdateProductTest"/>
+            <class name="tests.DeleteProductTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
